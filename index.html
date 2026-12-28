@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101321">
+  <meta name="description" content="Vitrine IA — ofertas selecionadas para você.">
+  <title>Vitrine IA | Ofertas selecionadas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="announcement">OFERTAS SELECIONADAS • COMPRE COM SEGURANÇA NA SHOPEE</div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Vitrine IA - início">
+      <span class="brand-mark">V</span><span>vitrine<span class="brand-accent">IA</span><small>ACHADOS INTELIGENTES</small></span>
+    </a>
+    <nav class="desktop-nav"><a href="#ofertas">Ofertas</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre</a></nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Abrir pesquisa">⌕</button>
+      <a class="admin-link" href="admin.html">Painel <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> CURADORIA DE OFERTAS</div>
+        <h1>Boas escolhas.<br><em>Preços que surpreendem.</em></h1>
+        <p>Descubra produtos interessantes, compare as informações e encontre sua próxima compra com poucos cliques.</p>
+        <a class="primary-button" href="#ofertas">Explorar ofertas <span>→</span></a>
+        <div class="hero-proof"><span class="proof-stars">★★★★★</span><span>Ofertas selecionadas para você</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração decorativa de compras">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="floating-card card-top"><span>✦</span> ACHADO DO DIA</div>
+        <div class="shopping-bag"><div class="bag-handle"></div><div class="bag-face">V<span>IA</span></div></div>
+        <div class="floating-card card-bottom"><b>+</b> SUA PRÓXIMA DESCOBERTA</div>
+        <div class="spark spark-a">✧</div><div class="spark spark-b">✦</div><div class="spark spark-c">✧</div>
+      </div>
+    </section>
+
+    <section class="benefit-strip">
+      <div><span class="benefit-icon">✦</span><span><b>Seleção prática</b><small>Ofertas reunidas em um só lugar</small></span></div>
+      <div><span class="benefit-icon">↗</span><span><b>Compra na loja parceira</b><small>Finalize no site da Shopee</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Descubra novidades</b><small>Novos achados serão adicionados</small></span></div>
+    </section>
+
+    <section class="products-section" id="ofertas">
+      <div class="section-heading">
+        <div><div class="eyebrow">NOSSA VITRINE</div><h2>Ofertas em destaque<span>.</span></h2><p>Escolha uma oferta e veja os detalhes na loja parceira.</p></div>
+        <div class="product-tools"><label class="search-box" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar produto..." aria-label="Buscar produto"></label>
+          <select id="sortSelect" aria-label="Ordenar produtos"><option value="featured">Em destaque</option><option value="az">Nome A–Z</option></select>
+        </div>
+      </div>
+      <div class="category-row"><button class="category-chip active" data-category="all">Todos</button><button class="category-chip" data-category="shopee">Shopee</button></div>
+      <div class="product-grid" id="productGrid"><div class="loading-state">Carregando ofertas...</div></div>
+      <p class="affiliate-note">Como associado/afiliado, podemos receber uma comissão por compras qualificadas realizadas por meio dos links desta página. Isso não altera o preço pago por você.</p>
+    </section>
+
+    <section class="how-section" id="como-funciona">
+      <div class="how-intro"><div class="eyebrow">SIMPLES ASSIM</div><h2>Comprar ficou<br><em>mais fácil.</em></h2><p>A Vitrine IA organiza os achados. A compra e o pagamento acontecem diretamente na plataforma parceira.</p></div>
+      <div class="steps"><div class="step"><span>01</span><div><b>Explore</b><p>Navegue pelas ofertas publicadas na vitrine.</p></div></div><div class="step"><span>02</span><div><b>Confira</b><p>Veja as informações disponíveis e acesse a oferta.</p></div></div><div class="step"><span>03</span><div><b>Compre</b><p>Finalize sua compra diretamente na Shopee.</p></div></div></div>
+    </section>
+    <section class="about-band" id="sobre"><div class="about-symbol">✦</div><div><div class="eyebrow">SOBRE A VITRINE IA</div><h2>Achados que merecem sua atenção.</h2><p>Uma vitrine independente de divulgação de produtos. Preços, estoque, frete e condições podem mudar; confirme tudo na página do vendedor antes de comprar.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="./"><span class="brand-mark">V</span><span>vitrine<span class="brand-accent">IA</span><small>ACHADOS INTELIGENTES</small></span></a><p>© <span id="year"></span> Vitrine IA. Todos os direitos reservados.</p><a href="privacidade.html">Privacidade e transparência</a></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

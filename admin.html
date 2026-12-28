@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101321"><title>Painel | Vitrine IA</title><link rel="stylesheet" href="assets/css/admin.css"></head>
+<body><header><a class="brand" href="index.html"><span>V</span> Vitrine IA</a><a href="index.html">← Voltar à loja</a></header>
+<main><div class="eyebrow">ÁREA DE GERENCIAMENTO</div><h1>Painel da vitrine</h1><p class="lead">Cadastre links e prepare os dados dos produtos. O painel desta versão funciona no seu navegador; para publicar alterações para todos os visitantes, atualize <code>assets/js/products.js</code> e envie o commit ao GitHub.</p>
+<div class="notice"><b>Importante:</b> o link curto da Shopee não fornece necessariamente nome, foto e preço para leitura automática. Preencha os dados conferidos na página do produto. Não há publicação global nem agente de IA ativo nesta versão estática.</div>
+<section class="panel"><h2>Novo produto</h2><form id="productForm">
+<label>Nome do produto<input id="title" required maxlength="100" placeholder="Ex.: Fone Bluetooth sem fio"></label>
+<label>Link de afiliado<input id="url" type="url" required placeholder="https://s.shopee.com.br/..."></label>
+<label>URL da imagem (opcional)<input id="image" type="url" placeholder="https://..."></label>
+<label>Descrição curta<textarea id="description" maxlength="240" rows="3" placeholder="Descreva os principais benefícios confirmados."></textarea></label>
+<button class="primary" type="submit">Adicionar à lista local</button></form><p id="feedback" class="feedback" role="status"></p></section>
+<section class="panel"><div class="panel-head"><h2>Produtos desta sessão</h2><button id="exportBtn" class="secondary">Exportar products.js</button></div><p class="muted">Os novos itens ficam salvos apenas neste navegador até você exportar o arquivo.</p><div id="items"></div></section>
+<section class="panel"><h2>Como ativar automação com IA</h2><p>Para um agente real, conecte um backend (por exemplo, Cloudflare Worker) a um provedor de IA e a uma fonte autorizada de dados de produtos. Nunca coloque uma chave de API no JavaScript público do GitHub Pages. Consulte <code>README.md</code> para a arquitetura recomendada.</p></section>
+</main><script src="assets/js/products.js"></script><script src="assets/js/admin.js"></script></body></html>
